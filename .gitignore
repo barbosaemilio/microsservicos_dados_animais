@@ -18,6 +18,7 @@ target/
 *.iws
 *.iml
 *.ipr
+out/
 
 ### NetBeans ###
 /nbproject/private/
@@ -31,3 +32,19 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Logs e arquivos locais ###
+*.log
+logs/
+.env
+application-local.properties
+application-local.yml
+
+### Bancos de dados locais (H2 em arquivo) ###
+*.mv.db
+*.trace.db
+
+### Sistema operacional ###
+.DS_Store
+Thumbs.db
+*~
